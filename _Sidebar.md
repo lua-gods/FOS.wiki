@@ -5,5 +5,5 @@ some random category
 * [How to create App](https://github.com/lua-gods/FOS/wiki/Create-app)
 
 Apis
-* [something](https://github.com/lua-gods/FOS/wiki/Home)
-* [nothing](https://github.com/lua-gods/FOS/wiki/Home)
+* [pages](https://github.com/lua-gods/FOS/wiki/pages)
+* [page elements](https://github.com/lua-gods/FOS/wiki/page-elements)
