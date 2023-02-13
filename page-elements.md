@@ -38,5 +38,25 @@ texture that will be rendered
 
 `texture = <texture>`
 
+# pressAction (function, boolean)
+makes element selectable
+if its function it will be called when its selected and pressed
 
-color, select_color
+`pressAction = true`,
+`pressAction = function() APP.open() end`
+
+# color, select_color (vec3, vec4, string)
+color that will be used for rendering element
+select_color will be used instead of color if element selected
+
+vec3 is rgb from 0 to 1
+
+vec4 is rgba from 0 to 1
+
+string is color from theme `<theme, default or light or dark>.<color name>`
+when `<theme>.` is not provided it will use current theme instead (default)
+
+`color = vec(1, 0.7, 0.82)`,
+`select_color = vec(0.7, 0.22, 1, 1)`,
+`color = "dark.text"`,
+`select_color = "text_select"`
