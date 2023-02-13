@@ -11,3 +11,32 @@ local app = APP.begin("APP ID", "DISPLAY NAME")
 6. and now you should be able to see your app in home screen
 
 Check out [pages](https://github.com/lua-gods/FOS/wiki/pages) if you want to know how to make page 
+
+### here is example app that shows Hello World when opened
+```lua
+local app = APP.begin("my_awesome app", "my awesome app")
+
+app.pages.main = {
+    {type = "text", text = "Hello World"}
+}
+```
+
+### How to export app?
+
+1. add:
+```lua
+return [=[
+```
+to the start of script
+
+2. add:
+```lua
+]=]
+```
+to the end of script
+
+3. now export option should be enabled in settings, go to settings app
+
+4. go to apps category, your app name, and select export
+
+5. it should export into \<figura folder>/data/FOS.exported_app.json
