@@ -3,6 +3,7 @@
 1. create table variable
 ```lua
 app.pages.<page name> = {
+    orientation = "portrait" -- if its set to "landscape", true, 1 screen will rotate
     -- elements
 }
 ```
