@@ -1,6 +1,7 @@
 [Home](https://github.com/lua-gods/FOS/wiki/Home)
 
-[How to create App](https://github.com/lua-gods/FOS/wiki/Create-app)
+some random category
+* [How to create App](https://github.com/lua-gods/FOS/wiki/Create-app)
 
 Apis
 * [something](https://github.com/lua-gods/FOS/wiki/Home)
