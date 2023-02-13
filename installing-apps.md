@@ -1,4 +1,4 @@
-### How to install app?
+# How to install app?
 
 ## json file
 
