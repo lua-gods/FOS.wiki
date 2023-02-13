@@ -7,3 +7,4 @@ Help
 Apis
 * [pages](https://github.com/lua-gods/FOS/wiki/pages)
 * [page elements](https://github.com/lua-gods/FOS/wiki/page-elements)
+* [texture](https://github.com/lua-gods/FOS/wiki/texture)
