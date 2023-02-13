@@ -1,12 +1,12 @@
-## Page elements? what are those?
+# Page elements? what are those?
 
 Page elements are just tables with special info to tell how to draw it
 
-# Creating element
+## Creating element
 1. create a table `{}`
 2. put components
 
-## Components:
+# Components:
 
 # type (string) (required)
 There are 3 types: text, texture, rectangle
