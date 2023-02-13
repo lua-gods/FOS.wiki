@@ -1,6 +1,6 @@
 ## Page elements? what are those?
 
-Page elements are just table with special info to tell how to draw it
+Page elements are just tables with special info to tell how to draw it
 
 # Creating element
 1. create a table `{}`
