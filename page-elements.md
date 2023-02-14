@@ -9,7 +9,15 @@ Page elements are just tables with special info to tell how to draw it
 # Components:
 
 ## type (string) (required)
-There are 3 types: text, texture, rectangle
+There are 4 types: text, texture, rectangle, marker
+
+text is used for drawing text
+
+texture is used to draw texture
+
+rectangle draws rectangle
+
+marker is just invisible and only accepts pos and size
 
 ## pos (vector2)
 controls position of element
