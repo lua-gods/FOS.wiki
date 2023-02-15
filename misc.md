@@ -9,7 +9,9 @@ returns true if key is pressed, false when not pressed, nil when key doesnt exis
 ## `app.setPage(page_name)`
 sets current page to page with given name
 
-## `app.redraw({...})`
+## `app.redraw({...}, dont_update)`
 redraws whole screen
 
 if table is provided it will only redraw elements that their indexes are in that table
+
+dont_update is boolean, if its true screen will not update
