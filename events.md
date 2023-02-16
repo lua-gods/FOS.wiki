@@ -4,6 +4,7 @@ events is variable stored in app variable that you get when creating app `app.ev
 
 ## `INIT(...)`
 init event is called when app is opened
+
 `...` are arguments provided by other app that opened this app
 
 ## `TICK()`
