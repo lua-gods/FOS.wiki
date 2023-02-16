@@ -1,5 +1,9 @@
 # Other useful things
 
+## `APP.open(app_name, ...)`
+opens app with name `app_name`, if `app_name` is nil it will open home screen
+`...` extra arguments that will be used in init event when opening app
+
 ## `app.can_be_opened = true`
 variable that when its false it will hide app from home screen
 
