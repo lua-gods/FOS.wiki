@@ -1,5 +1,5 @@
 # app data
-a fancy way of saving variables between FOS reloads
+a fancy way of saving variables between FOS reloads (per app)
 
 you can access it with `app.data`
 its a table, you can save most of variable types
