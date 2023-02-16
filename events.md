@@ -2,8 +2,9 @@
 
 events is variable stored in app variable that you get when creating app `app.events`, its a table with all events
 
-## `INIT()`
+## `INIT(...)`
 init event is called when app is opened
+`...` are arguments provided by other app that opened this app
 
 ## `TICK()`
 called 20 times per second
