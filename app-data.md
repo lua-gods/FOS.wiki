@@ -1,4 +1,4 @@
-# data
+# app data
 a fancy way of saving variables between FOS reloads
 
 you can access it with `app.data`
