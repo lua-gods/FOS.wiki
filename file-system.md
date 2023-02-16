@@ -9,7 +9,7 @@ after you are done with adding stuff do `fileSystem.save()`
 
 # example
 ```lua
-if  not fileSystem.photos then
+if not fileSystem.photos then
     fileSystem.photos = {}
 end
 
