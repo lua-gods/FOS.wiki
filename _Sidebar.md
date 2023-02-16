@@ -9,5 +9,5 @@ Apis
 * [page elements](https://github.com/lua-gods/FOS/wiki/page-elements)
 * [events](https://github.com/lua-gods/FOS/wiki/events)
 * [texture](https://github.com/lua-gods/FOS/wiki/texture)
-* [data](https://github.com/lua-gods/FOS/wiki/data)
+* [app data](https://github.com/lua-gods/FOS/wiki/app-data)
 * [misc](https://github.com/lua-gods/FOS/wiki/misc)
