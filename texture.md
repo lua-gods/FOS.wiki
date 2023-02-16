@@ -26,3 +26,9 @@ sets specified region to color
 applies function to specified region
 function gets 3 arguments: x, y, color
 returned color will be used as new color, if no color returned pixel will not change
+
+## `texture:save()`
+converts texture into base64
+
+## `texture:copy()`
+creates copy of texture
