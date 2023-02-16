@@ -11,5 +11,5 @@ after you are done with adding stuff do `app.data:save()` (remember use `:` not 
 ```lua
 -- save color
 app.data.color = vec(1, 0.59, 0.8)
-app.data.save()
+app.data:save()
 ```
