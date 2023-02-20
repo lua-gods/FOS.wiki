@@ -14,7 +14,7 @@ Check out [pages](https://github.com/lua-gods/FOS/wiki/pages) if you want to kno
 
 ### here is example app that shows Hello World when opened
 ```lua
-local app = APP.begin("my_awesome app", "my awesome app")
+local app = APP.begin("my_awesome_app", "my awesome app")
 
 app.pages.main = {
     {type = "text", text = "Hello World"}
