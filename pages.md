@@ -5,7 +5,7 @@
 app.pages.<page name> = {
     orientation = "portrait" -- if its set to "landscape", true, 1 screen will rotate
     resolution_multiplier = 1, -- multiplier for screen resolution
-    -- elements
+    -- elements here
 }
 ```
 2. replace `<page name>` with name of page, `main` will be used when opening app
