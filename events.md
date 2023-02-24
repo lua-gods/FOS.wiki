@@ -22,10 +22,14 @@ called when key is pressed (left, right, down, up arrows and enter, backspace)
 ## `POST_KEY_PRESS(pressed_key)`
 called after key is pressed and after all actions by key has been executed
 
+## `KEYBOARD(text, confirm)`
+text is text typed in chat, if nil message is being cancelled
+confirm is boolean, false when message is still typed, true when it is sent
+
 # examples
 ```lua
 -- create init event and change page to "menu"
-function events.init()
+function events.open()
     app.setPage("menu")
 end
 ```
