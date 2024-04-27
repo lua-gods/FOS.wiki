@@ -39,4 +39,4 @@ to the end of script
 
 4. go to apps category, your app name, and select export
 
-5. it should export into \<figura folder>/data/FOS.exported_app.json
+5. it should export into \<figura folder>/config/FOS.exported_app.json
